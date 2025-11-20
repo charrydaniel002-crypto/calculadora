@@ -1,0 +1,60 @@
+/* Fondo general */
+body {
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg, #4b79a1, #283e51);
+text-align: center;
+padding-top: 40px;
+color: white;
+}
+
+/* Título */
+h1 {
+margin-bottom: 30px;
+font-size: 32px;
+font-weight: bold;
+}
+
+/* Tarjetas */
+.card {
+background: rgba(255, 255, 255, 0.15);
+width: 330px;
+margin: 20px auto;
+padding: 25px;
+border-radius: 12px;
+backdrop-filter: blur(8px);
+border: 1px solid rgba(255, 255, 255, 0.2);
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+input {
+width: 85%;
+padding: 10px;
+margin-bottom: 12px;
+border: none;
+border-radius: 6px;
+text-align: center;
+}
+
+/* Botones */
+button {
+padding: 10px 20px;
+cursor: pointer;
+background: #00c6ff;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+transition: 0.2s;
+}
+
+/* Hover del botón */
+button:hover {
+background: #009bd1;
+}
+
+/* Texto de resultado */
+p {
+margin-top: 15px;
+font-weight: bold;
+font-size: 18px;
+}
